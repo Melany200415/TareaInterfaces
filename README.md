@@ -7,12 +7,6 @@ Fecha: Mayo 2026
 
 # Descripción:
 # Ejercicio 1 - Figuras 
-El sistema fue diseñado utilizando una clase abstracta Figura para definir
-atributos y comportamientos comunes a todas las figuras geométricas. Las
-subclases Circulo, Rectangulo y TrianguloRectangulo implementan sus propias
-fórmulas de área y perímetro aplicando herencia y @Override. En el método main
-se utiliza un arreglo Figura[] para recorrer diferentes tipos de figuras y
-llamar al método describir(), demostrando polimorfismo y manteniendo un código
-limpio y reutilizable.
+El sistema fue creado a partir de una clase abstracta llamada Figura, la cual define los atributos y comportamientos generales compartidos por todas las figuras geométricas. Las clases Circulo, Rectangulo y TrianguloRectangulo heredan de esta clase e implementan sus propias fórmulas para calcular el área y el perímetro utilizando herencia y sobrescritura de métodos con @Override. En el método main, se emplea un arreglo de tipo Figura[] para recorrer distintos objetos y ejecutar el método describir(), evidenciando el uso del polimorfismo y permitiendo un código más organizado, reutilizable y fácil de mantener.
  # Ejercicio 2 - Empleados 
- 
+ El sistema se construyó utilizando una clase abstracta denominada Empleado, encargada de definir los atributos y métodos comunes para todos los empleados. Gracias a la herencia y al polimorfismo, cada tipo de empleado implementa su propia lógica para calcular el salario. Además, se añadió la interfaz Bonificable con el propósito de asignar bonos únicamente a ciertos empleados. Dentro del método main, se utiliza instanceof para identificar los objetos que pueden recibir bonificaciones, manteniendo así una estructura flexible, clara y reutilizable.
